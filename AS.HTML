@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Work Landing</title>
+</head>
+<style>
+    *{
+        margin: 0-px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    body{
+        margin: 0px;
+        font-family: arial;
+        background:3dbe8f9;
+        padding: 20px;
+    }
+    .main-page{
+        background-color: white;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    *{
+        box-sizing: border-box;
+    }
+    p{
+        margin-bottom: 25px;
+    }
+    button{
+        margin-top: 10px;
+    }
+    a,button{
+        display: inline-block;
+        margin-top: 15px;
+    }
+    .header{
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        background:rgb(202, 192, 237);
+        padding: 15px 25px;
+        border-radius: 0px;
+        flex-direction: row;
+    }
+    header h2{
+        color: #5c95e4;
+        margin: 0;
+    }
+    .header nav a{
+        margin: 0 10px;
+        text-decoration: none;
+        color: #444;
+    }
+     .btn-blue{
+        background:rgb(106, 106, 188);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+    }
+    .hero{
+        display: flex;
+        flex-direction: row-reverse;
+        background:#e5e7eb;
+        gap: 20px;
+        padding: 20px;
+        border-radius: 0px;
+        margin-top: 0px;
+        text-align:center;
+        margin-bottom: 10px;
+        padding-top: 20px;
+        padding-bottom: 10px;
+        border-bottom: none;
+        overflow: visible;
+        height: auto;
+        min-height: auto;
+    }
+    .hero-left{
+        flex: 1;
+        width: 50px;
+    }
+    .hero-right{
+        width: 50%;
+        flex: 1;
+        text-align: left;
+    }
+    .hero-right h1{
+        text-align: left;
+    }
+      .hero-right h2{
+        text-align: left;
+        font-size: 28px;
+    }
+      .hero-right p{
+        text-align: left;
+    }
+    .hero-left img{
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 15px;
+        display:block ;
+        margin-top: 20px;
+        position: relative;
+        top: 5px;
+    }
+    .hero p{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .hero-btn{
+        font-size: 16px;
+        padding: 12px 24px;
+    }
+    .choose{
+        background:rgb(200, 198, 231);
+        padding-top: 20px;
+        border-radius: 0px;
+        margin-top: 10px;
+        border-top: none;
+        padding-bottom: 0px;
+        margin-bottom: 0px;
+        padding-top: 20px;
+    }
+    .choose h2{
+        text-align: center;
+    }
+    .choose p{
+        text-align: center;
+    }
+    .cards{
+        display: flex;
+        gap:15px;
+        background: white;
+        border: 1px solid #e5e7eb;
+        padding: 20px;
+        border-radius: 15px;
+        margin-top: 15px;
+    }
+    .card{
+        flex:1;
+        border: 1px solid #ddd;
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: #d9d0f4;
+        text-align: center;
+    }
+    .card h2{
+        font-size: 14px;
+    }
+    .card p{
+        font-size: 10px;
+    }
+    .stats{
+        display: flex;
+        gap: 12px;
+        margin-top: 15px;
+    }
+    .stat-box{
+
+        padding-bottom: 20px;
+        position: relative;
+        background: rgb(188, 184, 206);
+        padding: 14px;
+        border-radius: 12px;
+        flex: 1;
+        display: flex;
+        min-height: 95px;
+        flex-direction: column;
+        justify-content: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .stat-box h2{
+        font-size:14px;
+        font-weight: 700;
+        margin: 0 0 5px 0;
+        line-height: 1.2;
+    }
+    .stat-box h3{
+        margin: 0;
+        font-size: 16px;
+    }
+    .stat-box p{
+        margin:0px;
+        color: #666;
+        font-size: 11px;
+        line-height: 1.3;
+    }
+    .features{
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+    }
+    .feature-box{
+        background: #f9fafb;
+        border: 1px solid #eee;
+        padding: 30px;
+        border-radius: 15px;
+        flex: 1;
+        min-width: 200px;
+    }
+    .feature,.card{
+        margin-top: 30px;
+    }
+    .feature-box h2{
+        font-size: 16px;
+        margin: 0 0 8px 0;
+    }
+    .feature-box p{
+        font-size: 13px;
+        color: #666;
+        margin: 0;
+        line-height: 1.4;
+    }
+    .features.feature-box:nth-child(n+4){
+        padding: 10px;
+    }
+    .features.feature-box:nth-child(n+4) h2{font-size: 12px;}
+        .features.feature-box:nth-child(n+4) p{font-size: 10px;}
+</style>
+<body>
+    <div class="main-page">
+    <div class="header">
+        <nav>
+            <a href="#home">home</a>
+            <a href="#about">about</a>
+            <a href="#solutions">solutions</a>
+            <a href="#spaces">spaces</a>
+            <a href="#contact">Contact</a>
+        <a href="https://wa.me/03024455668" class="btn-blue">Schedule a Tour</a></div>
+        </nav>
+    <div class="hero" id="home">
+        <div class="hero-left">
+            <IMG src="apex.png"alt="Office" style="width: 100%; border-radius: 15px;">
+        </div>
+                <div class="hero-right">
+     <h1>Apex Solutions</h1>
+    <h1>Your Premium Corporate Business Center</h1>
+    <p>Modern offices,flexible workspaces,and meeting rooms designed for growth.</p>
+    <a href="https://wa.me/03024455668" class="btn-blue">Book a Tour</a>
+     <a href="#spaces" class="btn-blue">View Spaces</a>
+     <br>
+     <br>
+     <div class="stats" id="spaces">
+    <div class="stat-box">
+        <h2>50+ Offices</h2>
+        <p>Across major cities</p>
+    </div>
+    <div class="stat-box">
+        <h2>24/7 Access</h2>
+        <p>Secure & always available</p>
+    </div>
+    <div class="stat-box" >
+    <h2>100+ Companies</h2>
+     <p>Trusted by growing teams</p>
+    </div>
+    </div>
+    </div>
+        </div>
+    </div>
+    <div class="choose" id="solutions">
+        <h2>Why Choose Apex Solutions</h2>
+        <p>Everything you need to run and grow your business,all in one place.</p>
+        <div class="cards">
+            <div class="card">
+        <h2>Flexible Workspace</h2>
+        <p>Scalable offices and coworking spaces tailored to your team's needs.</p>
+    </div>
+    <div class="card">
+        <h2>Premium Amenities</h2>
+        <p>Meeting rooms,lounges,cafe,and fitness access for members.</p>
+    </div>
+    <div class="card">
+        <h2>Prime Location</h2>
+        <p>Located in the heart of the Business district with easy transit access.</p>
+    </div>
+    </div>
+    <div id="about" style="padding: 20px; text-align: center;">
+        <h1>About us</h1> 
+        <P>Apex Solution is your premium corporate business center providing modern offices,flexible workspaces,and meeting rooms tailored to your needs.</P>
+    </div>
+    <div id="contact" style="padding: 15px; text-align: center;">
+        <h1>Contact Us</h1>
+        <p>Phone:03024455668</p>
+        <p>Email:info@apexsolutions.com</p>
+        <a href="https://wa.me/03024455668" style="color: #eee; background: green; padding: 10px 20px; border-radius: 5px;">Whatsapp us</a>
+    </div>
+</body>
+</html>
